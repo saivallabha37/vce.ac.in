@@ -1,0 +1,6 @@
+vce.ac.in
+cukerala.ac.in
+
+next js
+payload cms
+PostgreSQL
