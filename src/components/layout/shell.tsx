@@ -5,7 +5,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
   return (
     <div className="min-h-screen bg-background">
       <Navbar />
-      <main id="content">{children}</main>
+      <main id="content" className="margintop">{children}</main>
       <Footer />
     </div>
   );
