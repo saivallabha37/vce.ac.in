@@ -67,22 +67,18 @@ export function Navbar() {
       </div>
       <div className="container pt-3">
         <nav
-          className="flex min-h-20 items-center gap-6 rounded-[32px] border border-white/55 bg-white/78 px-4 py-3 shadow-[0_16px_50px_-30px_rgba(15,23,42,0.5)] backdrop-blur-2xl"
+          className="flex min-h-[84px] items-center gap-6 rounded-[32px] border border-white/55 bg-white/78 px-5 py-2.5 shadow-[0_16px_50px_-30px_rgba(15,23,42,0.5)] backdrop-blur-2xl"
           aria-label="Primary navigation"
         >
-          <Link href="/" className="flex min-w-64 items-center gap-3">
-          <Image
-            src="/brand/vce-logo.png"
-            alt="Vasavi College of Engineering logo"
-            width={64}
-            height={64}
-            priority
-            className="h-16 w-16 object-contain"
-          />
-            <span className="flex flex-col">
-              <span className="text-xl font-bold tracking-tight text-primary">{siteConfig.shortName}</span>
-              <span className="max-w-40 text-sm font-medium leading-5 text-slate-600">{siteConfig.name}</span>
-            </span>
+          <Link href="/" className="flex shrink-0 items-center logo-navbar">
+            <Image
+              src="/brand/vce-logo.png"
+              alt="Vasavi College of Engineering logo"
+              width={80}
+              height={80}
+              priority
+              className="h-[72px] w-[72px] object-contain"
+            />
           </Link>
           <div className="relative hidden flex-1 items-center justify-center gap-1 xl:flex">
             {navbarSections.map((item) => (

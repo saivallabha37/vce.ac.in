@@ -9,6 +9,15 @@ export const metadata: Metadata = {
   },
   description:
     "Modern CMS-powered website for Vasavi College of Engineering, Hyderabad.",
+  icons: {
+    icon: [
+      {
+        url: "/brand/vce-icon.png",
+        type: "image/png"
+      }
+    ],
+    apple: "/brand/vce-icon.png"
+  },
   openGraph: {
     title: "Vasavi College of Engineering",
     description:
